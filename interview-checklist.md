@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1. Module 1: The starter already provided the chat page and Python server. My main task was to complete call_gemini() in gemini_client.py, which connects the backend to Gemini and returns the answer with token usage and response time. Keeping the Gemini call separate makes it easier to manage and test.
+2. 
+3. 
+4. Module 1: I used a retry mechanism in gemini_client.py that allows up to 3 attempts, with a longer wait after each failure. During testing, Gemini returned a 429 quota error, and after the retries failed, the application showed a friendly connection error instead of crashing.
+5. Module 1: The application sends the user's question as message_text along with a system_instruction that guides Gemini's response. The API key is kept in .env and is not included in the request text or printed in logs. This helps protect sensitive credentials.
+6. 
+7. Module 1: In one successful test, Gemini reported 44 input tokens and 38 output tokens, making a total of 82 tokens. The response took 1.38 seconds. These numbers help me understand the API usage and monitor response time.
+8. Module 1: I completed Module 1 by implementing the missing Gemini API call in gemini_client.py. I added retries, exponential backoff, actual token usage reporting and response timing. Finally, check.py passed all 7 out of 7 checks.
