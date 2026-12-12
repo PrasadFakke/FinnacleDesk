@@ -1,6 +1,6 @@
 # Guide State - Module 1
 
-**Current Stage:** Finish (staging files and running key check)
+**Current Stage:** Complete
 
 ## Stages Completed
 - [x] Start
@@ -8,6 +8,8 @@
 - [x] Execution plan
 - [x] Code generation plan
 - [x] Code and test run
+- [x] Finish
 
 ## Stages Remaining
-- [ ] Finish
+
+**Module 1 is complete.**
