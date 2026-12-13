@@ -52,3 +52,60 @@ def search_handbook(
 
 
 # Module 3a: add the get_my_expense_claims tool below this line.
+
+
+class GetMyExpenseClaimsInput(BaseModel):
+    """The checked input of get_my_expense_claims. It has no fields: the tool takes no input."""
+    pass
+
+
+@mcp.tool()
+def get_my_expense_claims(ctx: Context) -> str:
+    """Get the expense claims of the employee who is asking.
+
+    Input: none. This tool takes no parameters.
+    Returns: a JSON list of the asker's expense claims, newest first (sorted by expense_date descending).
+    Each claim has these fields:
+    - claim_id (string, for example "EXP-0033")
+    - employee_id (string, for example "E017")
+    - expense_date (string, YYYY-MM-DD format, for example "2026-12-07")
+    - vendor (string, for example "The Bay Leaf")
+    - category (string, for example "client_entertainment")
+    - amount (number, in rupees, for example 4200)
+    - status (string, for example "pending" or "approved")
+    - decided_by (string, the approver's ID, or empty string if pending)
+    - submitted_on (string, YYYY-MM-DD format)
+    """
+    import csv
+    from pathlib import Path
+
+    asker = asker_id_from(ctx)
+    if asker is None:
+        raise ValueError("No asker_id in request metadata")
+
+    logger.info("get_my_expense_claims called by %s", asker)
+
+    # Validate input (empty model)
+    GetMyExpenseClaimsInput()
+
+    # Read the CSV file
+    csv_path = Path(__file__).parent.parent / "data" / "expense_claims.csv"
+    try:
+        with open(csv_path, "r", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            all_claims = list(reader)
+    except FileNotFoundError:
+        raise FileNotFoundError(f"Expense claims file not found: {csv_path}")
+
+    # Filter claims for this employee
+    my_claims = [claim for claim in all_claims if claim["employee_id"] == asker]
+
+    # Convert amount to number and handle empty decided_by
+    for claim in my_claims:
+        claim["amount"] = int(claim["amount"])
+        # decided_by is already empty string if blank in CSV, so no change needed
+
+    # Sort by expense_date descending (newest first)
+    my_claims.sort(key=lambda c: c["expense_date"], reverse=True)
+
+    return json.dumps(my_claims, ensure_ascii=False)
