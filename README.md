@@ -1,26 +1,26 @@
-# FinnacleDesk
+# ✨ FinnacleDesk
 
 An AI-powered employee service desk for handling finance policy questions and expense claim submissions at FinWorks Pvt. Ltd. Built with Google Gemini, FastAPI, and the Model Context Protocol (MCP), FinnacleDesk provides intelligent, policy-compliant responses with verified citations from the company handbook.
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Project Structure](#project-structure)
-- [Prerequisites](#prerequisites)
-- [Installation and Setup](#installation-and-setup)
-- [Environment Variables](#environment-variables)
-- [Running the Application](#running-the-application)
-- [How It Works](#how-it-works)
-- [Testing](#testing)
-- [Architecture Decisions](#architecture-decisions)
-- [Security and Privacy](#security-and-privacy)
-- [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [Acknowledgements](#acknowledgements)
+- [✨ Key Features](https://github.com/PrasadFakke/FinnacleDesk#-key-features)
+- [🛠️ Technology Stack](https://github.com/PrasadFakke/FinnacleDesk#️-technology-stack)
+- [🏗️ System Architecture](https://github.com/PrasadFakke/FinnacleDesk#️-system-architecture)
+- [📁 Project Structure](https://github.com/PrasadFakke/FinnacleDesk#-project-structure)
+- [📋 Prerequisites](https://github.com/PrasadFakke/FinnacleDesk#-prerequisites)
+- [🚀 Installation and Setup](https://github.com/PrasadFakke/FinnacleDesk#-installation-and-setup)
+- [⚙️ Environment Variables](https://github.com/PrasadFakke/FinnacleDesk#️-environment-variables)
+- [▶️ Running the Application](https://github.com/PrasadFakke/FinnacleDesk#️-running-the-application)
+- [🔄 How It Works](https://github.com/PrasadFakke/FinnacleDesk#-how-it-works)
+- [🧪 Testing](https://github.com/PrasadFakke/FinnacleDesk#-testing)
+- [🧠 Architecture Decisions](https://github.com/PrasadFakke/FinnacleDesk#-architecture-decisions)
+- [🔒 Security and Privacy](https://github.com/PrasadFakke/FinnacleDesk#-security-and-privacy)
+- [🩹 Troubleshooting](https://github.com/PrasadFakke/FinnacleDesk#-troubleshooting)
+- [🤝 Contributing](https://github.com/PrasadFakke/FinnacleDesk#-contributing)
+- [🙏 Acknowledgements](https://github.com/PrasadFakke/FinnacleDesk#-acknowledgements)
 
 ---
 
