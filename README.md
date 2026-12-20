@@ -4,6 +4,12 @@ An AI-powered employee service desk for handling finance policy questions and ex
 
 ---
 
+### Live Website Link: https://finnacledesk.onrender.com/
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/91a50b24-16a4-4a04-a0a0-03e4879831a2" />
+
+---
+
 ## 📑 Table of Contents
 
 - [✨ Key Features](https://github.com/PrasadFakke/FinnacleDesk#-key-features)
